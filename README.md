@@ -1,3 +1,4 @@
+
 # Login Security and Fraud Detection Database
 
 A MySQL project that stores and analyses login activity to spot suspicious
@@ -18,10 +19,11 @@ password_reset_requests. Primary and foreign keys connect them.
 - Stored procedures
 
 ## Files
-- login_project_complete.sql: tables and data
-- login_project_queries.sql: 45 questions with queries
+- mysqlproject.sql: creates all 15 tables (with primary and foreign keys) and has the 45 questions with queries
+- login_*.sql: the data for each table, exported from MySQL
 
 ## How to run
 1. Open MySQL Workbench.
-2. Run login_project_complete.sql to create the tables and load the data.
-3. Run login_project_queries.sql to see the queries.
+2. Run mysqlproject.sql to create the tables.
+3. Run each login_*.sql file to load the data.
+4. Run the queries in mysqlproject.sql.
